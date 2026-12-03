@@ -1,6 +1,6 @@
 <img src="./assets/Banner.png" width="100%" alt="Banner" />
 
-# Halo, saya Sabiq 👋
+# Halo, saya FouthLow 👋
 
 **Game Developer & Technical Artist Enthusiast**  
 Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 3D. Saat ini sedang mendalami alur kerja pengembangan game serta integrasi aset visual ke dalam engine.
