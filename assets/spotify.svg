@@ -31,7 +31,15 @@
   
   <g clip-path="url(#vinylClip)">
     <g>
-      
+      <image
+      href="./assets/Cover.png"
+      x="23"
+      y="15"
+      width="58"
+      height="58"
+      preserveAspectRatio="xMidYMid slice"
+      filter="url(#monoCover)"
+    />
       <circle cx="56" cy="54" r="32" stroke="#ffffff" stroke-width="1" stroke-dasharray="4 3" opacity="0.35" />
       <circle cx="56" cy="54" r="22" stroke="#c9d1d9" stroke-width="1" opacity="0.25" />
       <circle cx="56" cy="54" r="7" fill="#0d1117" stroke="#ffffff" stroke-width="1.5" />
