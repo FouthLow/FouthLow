@@ -17,7 +17,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 ### 🎧 Currently Vibing / Favorite Track
 
 <a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ?si=68df042d5c5b49cc">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=spotify&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=true&bar_color=ffffff&bar_color_cover=false" alt="Music Player" />
+  <img src="https://img.shields.io/badge/▶_SPOTIFY_TRACK-OPEN_IN_SPOTIFY-111111?style=for-the-badge&logo=spotify&logoColor=ffffff&labelColor=262626" alt="Spotify Track" />
 </a>
 
 ---
@@ -31,7 +31,8 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 ---
 
 ### 🏢 Dream Company
-- **Oun Studio** — Membangun studio kreatif dan pengembangan game independen sendiri yang memadukan mekanik gameplay, visual 3D/2D, serta *automation tools*.
+- **Oun Studio** — Studio kreatif dan pengembangan game independen yang berfokus pada mekanik gameplay, visual 3D/2D, serta *automation tools*.
+- **Koiec** — Inisiatif/proyek studio pendukung yang melengkapi ekosistem karya kreatif dan pengembangan produk.
 
 ### 🕹️ Tools & Game Engine
 
