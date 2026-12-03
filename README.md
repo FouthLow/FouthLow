@@ -1,10 +1,10 @@
 <table>
   <tr>
     <td width="150" align="center">
-      <img src="./assets/pp.png" width="130" alt="Sabiq" />
+      <img src="./assets/pp.jpeg" width="130" alt="Sabiq" />
     </td>
     <td>
-      <img src="./assets/banner.png" width="100%" alt="Banner" />
+      <img src="./assets/Banner.png" width="100%" alt="Banner" />
     </td>
   </tr>
 </table>
