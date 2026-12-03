@@ -16,9 +16,11 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 ---
 ### 🎧 Currently Vibing / Favorite Track
 
-<a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ?si=68df042d5c5b49cc">
-  <img src="./assets/spotify.svg" alt="Spotify Track" />
-</a>
+<p align="center">
+  <a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ?si=68df042d5c5b49cc">
+    <img src="./assets/spotify.svg" width="100%" alt="Spotify Track" />
+  </a>
+</p>
 
 ---
 
