@@ -16,7 +16,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 ---
 ### 🎧 Currently Vibing / Favorite Track
 
-<a href="LINK_LAGU_SPOTIFY_ATAU_YOUTUBE">
+<a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ?si=68df042d5c5b49cc">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=spotify&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=true&bar_color=ffffff&bar_color_cover=false" alt="Music Player" />
 </a>
 
