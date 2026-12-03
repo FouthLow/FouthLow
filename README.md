@@ -21,7 +21,6 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
     <img src="./assets/spotify.svg" width="100%" alt="Spotify Track" />
   </a>
 </p>
-
 ---
 
 ### 📊 Statistik GitHub
