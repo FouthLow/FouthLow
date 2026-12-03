@@ -18,12 +18,8 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 <p align="center">
   <a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ?si=68df042d5c5b49cc">
-    <img src="./assets/spotify.svg?v=4" width="420" alt="Coming Up Roses - Harry Styles" />
+    <img src="./assets/spotify.svg?v=4" width="720" alt="Coming Up Roses - Harry Styles" />
   </a>
-</p>
-
-<p align="center">
-  <sub><b>Coming Up Roses</b> — Harry Styles · <a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ?si=68df042d5c5b49cc">Dengarkan di Spotify</a></sub>
 </p>
 
 ---
