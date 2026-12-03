@@ -1,4 +1,4 @@
-<img src="./assets/Banner.png" width="100%" alt="Banner" />
+<img src="./assets/yoru.gif" width="100%" alt="Banner" />
 
 # Halo, saya FouthLow 👋
 
