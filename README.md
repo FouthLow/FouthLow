@@ -14,6 +14,13 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 ![Profile Views](https://komarev.com/ghpvc/?username=FouthLow&style=for-the-badge&color=262626&label=VIEWS)
 
 ---
+### 🎧 Currently Vibing / Favorite Track
+
+<a href="LINK_LAGU_SPOTIFY_ATAU_YOUTUBE">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=spotify&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=true&bar_color=ffffff&bar_color_cover=false" alt="Music Player" />
+</a>
+
+---
 
 ### 📊 Statistik GitHub
 
