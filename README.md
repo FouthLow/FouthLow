@@ -5,14 +5,11 @@
 **Game Developer & Technical Artist Enthusiast**  
 Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 3D. Saat ini sedang mendalami alur kerja pengembangan game serta integrasi aset visual ke dalam engine.
 
----
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=FouthLow&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FouthLow&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
 ### 🛠️ Tools & Game Engine
 
 [![Tools](https://skillicons.dev/icons?i=blender,unity,godot)](https://skillicons.dev)
-
----
-
-### 📌 Proyek Unggulan
-- **[Nama Proyek 1](https://github.com/FouthLow/nama-repo-1)** — Deskripsi singkat 1 kalimat tentang proyek ini.
-- **[Nama Proyek 2](https://github.com/FouthLow/nama-repo-2)** — Deskripsi singkat 1 kalimat tentang proyek ini.
