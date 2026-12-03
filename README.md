@@ -1,13 +1,4 @@
-<table>
-  <tr>
-    <td width="150" align="center">
-      <img src="./assets/pp.jpeg" width="130" alt="Sabiq" />
-    </td>
-    <td>
-      <img src="./assets/Banner.png" width="100%" alt="Banner" />
-    </td>
-  </tr>
-</table>
+<img src="./assets/Banner.png" width="100%" alt="Banner" />
 
 # Halo, saya Sabiq 👋
 
