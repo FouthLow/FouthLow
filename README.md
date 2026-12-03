@@ -16,9 +16,8 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 ### 📊 Statistik GitHub
 
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=FouthLow&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideNums=ffffff&currStreakNum=ffffff&sideLabels=c9d1d9&dates=8b949e&border=30363d" height="165" alt="GitHub Streak" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=FouthLow&layout=compact&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&border_color=30363d" height="165" alt="Top Languages" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=FouthLow&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideNums=ffffff&currStreakNum=ffffff&sideLabels=c9d1d9&dates=8b949e&border=30363d&card_width=850" width="100%" alt="GitHub Streak" />
 </p>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=FouthLow&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area_color=161b22&area=true&border_color=30363d" width="100%" alt="Activity Graph" />
