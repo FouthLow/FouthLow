@@ -1,3 +1,14 @@
+<table>
+  <tr>
+    <td width="150" align="center">
+      <img src="./assets/pp.png" width="130" alt="Sabiq" />
+    </td>
+    <td>
+      <img src="./assets/banner.png" width="100%" alt="Banner" />
+    </td>
+  </tr>
+</table>
+
 # Halo, saya Sabiq 👋
 
 **Game Developer & Technical Artist Enthusiast**  
@@ -7,7 +18,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 ### 🛠️ Tools & Game Engine
 
-[![My Skills](https://skillicons.dev/icons?i=blender,unity,godot)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=blender,unity,godot)](https://skillicons.dev)
 
 ---
 
