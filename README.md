@@ -17,7 +17,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 ### 🎧 Currently Vibing / Favorite Track
 
 <a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ?si=68df042d5c5b49cc">
-  <img src="https://img.shields.io/badge/▶_SPOTIFY_TRACK-OPEN_IN_SPOTIFY-111111?style=for-the-badge&logo=spotify&logoColor=ffffff&labelColor=262626" alt="Spotify Track" />
+  <img src="./assets/spotify.svg" alt="Spotify Track" />
 </a>
 
 ---
