@@ -35,17 +35,11 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 ### 🏢 Dream Company
 
 <p align="left">
-  <img src="./assets/ounstudio.png" width="45" align="center" />
-  <strong> Oun Studio</strong>
-  <br/>
-  Studio kreatif dan pengembangan game independen yang berfokus pada mekanik gameplay, visual 3D/2D, serta <i>automation tools</i>.
+  <img src="./assets/ounstudio.png" width="100" align="center" />
 </p>
 
 <p align="left">
-  <img src="./assets/Koei_Tecmo.png" width="45" align="center" />
-  <strong> Koiec</strong>
-  <br/>
-  Inisiatif/proyek studio pendukung yang melengkapi ekosistem karya kreatif dan pengembangan produk.
+  <img src="./assets/Koei_Tecmo.png" width="100" align="center" />
 </p>
 
 ### 🕹️ Tools & Game Engine
