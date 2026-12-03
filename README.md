@@ -7,9 +7,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 ### 🛠️ Tools & Game Engine
 
-![Blender](https://img.shields.io/badge/-F5792A?style=for-the-badge&logo=blender&logoColor=white)
-![Unity](https://img.shields.io/badge/-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Godot](https://img.shields.io/badge/-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=blender,unity,godot)](https://skillicons.dev)
 
 ---
 
