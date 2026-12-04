@@ -15,7 +15,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 ---
 
-### 🚧 Current Project Progress
+<img src="./assets/title-progress.svg" width="100%" alt="Current Project Progress" />
 
 <p align="center">
   <img src="./assets/project-progress.svg" width="100%" alt="Current Project Progress" />
@@ -23,7 +23,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 ---
 
-### 🎧 Currently Vibing / Favorite Track
+<img src="./assets/title-vibing.svg" width="100%" alt="Currently Vibing / Favorite Track" />
 
 <p align="center">
   <a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ?si=68df042d5c5b49cc">
@@ -33,7 +33,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 ---
 
-### 📊 Statistik GitHub
+<img src="./assets/title-stats.svg" width="100%" alt="Statistik GitHub" />
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=FouthLow&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideNums=ffffff&currStreakNum=ffffff&sideLabels=c9d1d9&dates=8b949e&border=30363d&card_width=850" width="100%" alt="GitHub Streak" />
@@ -41,7 +41,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 ---
 
-### 🏢 Dream Company
+<img src="./assets/title-company.svg" width="100%" alt="Dream Company" />
 
 <p align="left">
   <img src="./assets/ounstudio.png" width="100" align="center" />
@@ -53,6 +53,6 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 ---
 
-### 🕹️ Tools & Game Engine
+<img src="./assets/title-tools.svg" width="100%" alt="Tools & Game Engine" />
 
 [![Tools](https://skillicons.dev/icons?i=blender,unity,godot&theme=dark)](https://skillicons.dev)
