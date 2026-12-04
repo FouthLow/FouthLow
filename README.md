@@ -23,6 +23,12 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 ---
 
+<img src="./assets/title-achievements.svg" width="100%" alt="Achievements" />
+
+
+
+
+
 <img src="./assets/title-vibing.svg" width="100%" alt="Currently Vibing / Favorite Track" />
 
 <p align="center">
