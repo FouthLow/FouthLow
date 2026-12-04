@@ -52,4 +52,12 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 <img src="./assets/title-tools.svg" width="100%" alt="Tools & Game Engine" />
 
-[![Tools](https://skillicons.dev/icons?i=blender,unity,godot&theme=dark)](https://skillicons.dev)
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=blender,unity,godot,figma,vscode&theme=dark" alt="Tools" />
+  </a>
+  <br/>
+  <img src="https://img.shields.io/badge/LIBRESPRITE-111111?style=for-the-badge&logo=libresprite&logoColor=ffffff&labelColor=262626" alt="LibreSprite" />
+  <img src="https://img.shields.io/badge/CLIP_STUDIO_PAINT-111111?style=for-the-badge&logo=clipstudiopaint&logoColor=ffffff&labelColor=262626" alt="Clip Studio Paint" />
+  <img src="https://img.shields.io/badge/LIVE2D-111111?style=for-the-badge&logo=live2d&logoColor=ffffff&labelColor=262626" alt="Live2D" />
+</p>
