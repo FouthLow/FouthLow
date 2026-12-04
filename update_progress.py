@@ -21,7 +21,7 @@ def update_svg(progress: float, project_name: str | None = None, svg_path: Path 
     # Hitung lebar bar (maksimal 842px)
     bar_width = 0 if progress <= 0 else max(2, round((progress / 100.0) * MAX_BAR_WIDTH))
 
-    # 1. Update lebar bar pada 3 <rect> di dalam bar utama (y="24")
+    # 1. Update lebar bar pada 3 <rect> di dalam bar utama (x="4", y="24")
     bar_colors = {"#e5e5e5", "#ffffff", "#a3a3a3"}
     rect_tag_pattern = re.compile(r"<rect\b[^>]*?/>")
     count = 0
@@ -29,7 +29,7 @@ def update_svg(progress: float, project_name: str | None = None, svg_path: Path 
     def replace_bar_width(match: re.Match[str]) -> str:
         nonlocal count
         tag = match.group(0)
-        if not re.search(r'\by="24"', tag):
+        if not re.search(r'\bx="4"', tag) or not re.search(r'\by="24"', tag):
             return tag
         fill_match = re.search(r'\bfill="([^"]+)"', tag)
         if not fill_match or fill_match.group(1).lower() not in bar_colors:
