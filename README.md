@@ -53,11 +53,12 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 <img src="./assets/title-tools.svg" width="100%" alt="Tools & Game Engine" />
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=blender,unity,godot,figma,vscode&theme=dark" alt="Tools" />
-  </a>
-  <br/>
-  <img src="https://img.shields.io/badge/LIBRESPRITE-111111?style=for-the-badge&logo=libresprite&logoColor=ffffff&labelColor=262626" alt="LibreSprite" />
-  <img src="https://img.shields.io/badge/CLIP_STUDIO_PAINT-111111?style=for-the-badge&logo=clipstudiopaint&logoColor=ffffff&labelColor=262626" alt="Clip Studio Paint" />
-  <img src="https://img.shields.io/badge/LIVE2D-111111?style=for-the-badge&logo=live2d&logoColor=ffffff&labelColor=262626" alt="Live2D" />
+  <img src="https://cdn.simpleicons.org/blender/ffffff" height="36" alt="Blender" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/unity/ffffff" height="36" alt="Unity" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/godotengine/ffffff" height="36" alt="Godot" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/figma/ffffff" height="36" alt="Figma" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/visualstudiocode/ffffff" height="36" alt="VS Code" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/libresprite/ffffff" height="36" alt="LibreSprite" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/clipstudiopaint/ffffff" height="36" alt="Clip Studio Paint" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/live2d/ffffff" height="36" alt="Live2D" />
 </p>
