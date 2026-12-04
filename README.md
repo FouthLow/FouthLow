@@ -14,11 +14,15 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 ![Profile Views](https://komarev.com/ghpvc/?username=FouthLow&style=for-the-badge&color=262626&label=VIEWS)
 
 ---
-<br/>
 
-<p align="left">
+### 🚧 Current Project Progress
+
+<p align="center">
   <img src="./assets/project-progress.svg" width="520" alt="Current Project Progress" />
 </p>
+
+---
+
 ### 🎧 Currently Vibing / Favorite Track
 
 <p align="center">
@@ -46,6 +50,8 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 <p align="left">
   <img src="./assets/Koei_Tecmo.png" width="100" align="center" />
 </p>
+
+---
 
 ### 🕹️ Tools & Game Engine
 
