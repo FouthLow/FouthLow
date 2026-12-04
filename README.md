@@ -1,9 +1,9 @@
 <img src="./assets/yoru.gif" width="100%" alt="Banner" />
 
-# Halo, saya FouthLow 👋
+# Hi, I'm FouthLow 👋
 
-**Game Developer & Technical Artist Enthusiast**  
-Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 3D. Saat ini sedang mendalami alur kerja pengembangan game serta integrasi aset visual ke dalam engine.
+**Game Dev & Technical Artist**  
+Building game prototypes, tinkering with 3D and shaders, and putting together clean UI or 2D visuals along the way. Usually stuck between figuring out why a mechanic broke and making things feel smoother in-engine.
 
 [![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=262626)](https://github.com/FouthLow)
 [![Itch.io](https://img.shields.io/badge/ITCH.IO-111111?style=for-the-badge&logo=itch.io&logoColor=e5e5e5&labelColor=262626)](https://itch.io)
