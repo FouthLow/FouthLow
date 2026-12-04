@@ -45,7 +45,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 <p align="center">
   <img src="./assets/ounstudio.svg" width="48%" alt="Oun Studio" />
-  <img src="./assets/KoeiTecmo.svg" width="48%" alt="Koei Tecmo" />
+  <img src="./assets/koeiTecmo.svg" width="48%" alt="Koei Tecmo" />
 </p>
 
 ---
