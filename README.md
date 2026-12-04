@@ -44,8 +44,8 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 <img src="./assets/title-company.svg" width="100%" alt="Dream Company" />
 
 <p align="center">
-    <img src="./assets/ounstudio.svg?v=2" width="8%" alt="Oun Studio" />
-    <img src="./assets/koeiTecmo.svg?v=2" width="8%" alt="Koei Tecmo" />
+    <img src="./assets/ounstudio.svg?v=2" width="16%" alt="Oun Studio" />
+    <img src="./assets/koeiTecmo.svg?v=2" width="16%" alt="Koei Tecmo" />
 </p>
 
 ---
