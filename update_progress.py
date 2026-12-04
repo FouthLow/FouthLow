@@ -22,10 +22,25 @@ def update_svg(progress: float, project_name: str | None = None, svg_path: Path 
     bar_width = 0 if progress <= 0 else max(2, round((progress / 100.0) * MAX_BAR_WIDTH))
 
     # 1. Update lebar bar pada 3 <rect> di dalam bar utama (y="24")
-    bar_pattern = re.compile(
-        r'(<rect\s+x="4"\s+y="24"\s+width=")(\d+)("(?:\s+height="(?:16|4|3)")?\s+fill="(?:#e5e5e5|#ffffff|#a3a3a3)"\s*/>)'
-    )
-    new_content, count = bar_pattern.subn(rf"\g<1>{bar_width}\g<3>", content)
+    bar_colors = {"#e5e5e5", "#ffffff", "#a3a3a3"}
+    rect_tag_pattern = re.compile(r"<rect\b[^>]*?/>")
+    count = 0
+
+    def replace_bar_width(match: re.Match[str]) -> str:
+        nonlocal count
+        tag = match.group(0)
+        if not re.search(r'\by="24"', tag):
+            return tag
+        fill_match = re.search(r'\bfill="([^"]+)"', tag)
+        if not fill_match or fill_match.group(1).lower() not in bar_colors:
+            return tag
+        width_match = re.search(r'\bwidth="\d+"', tag)
+        if not width_match:
+            return tag
+        count += 1
+        return tag[: width_match.start()] + f'width="{bar_width}"' + tag[width_match.end() :]
+
+    new_content = rect_tag_pattern.sub(replace_bar_width, content)
     if count != 3:
         raise RuntimeError(f"Expected 3 bar <rect> elements to update, got {count}.")
 
@@ -49,7 +64,10 @@ def update_svg(progress: float, project_name: str | None = None, svg_path: Path 
             raise RuntimeError("Elemen judul project tidak ditemukan.")
 
     svg_path.write_text(new_content, encoding="utf-8")
-    print(f"Updated {svg_path}: progress={pct_str}, width={bar_width}px" + (f", project={project_name}" if project_name else ""))
+    print(
+        f"Updated {svg_path}: progress={pct_str}, width={bar_width}px"
+        + (f", project={project_name}" if project_name else "")
+    )
 
 
 def main() -> None:
