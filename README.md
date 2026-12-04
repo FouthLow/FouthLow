@@ -43,10 +43,6 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 <img src="./assets/title-company.svg" width="100%" alt="Dream Company" />
 
----
-
-<img src="./assets/title-company.svg" width="100%" alt="Dream Company" />
-
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="middle" bgcolor="#111111">
