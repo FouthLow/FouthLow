@@ -54,7 +54,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=blender,unity,godot,figma,vscode&theme=dark" height="48" alt="Blender, Unity, Godot, Figma, VS Code" />
+    <img src="https://skillicons.dev/icons?i=blender,unity,godot,robloxstudio,figma,vscode&theme=dark" height="48" alt="Blender, Unity, Godot, Figma, VS Code" />
   </a>
   <img src="./assets/icon-libresprite.svg" height="48" alt="LibreSprite" />
   <img src="./assets/icon-blockbench.png" height="48" alt="BlockBencht" />
