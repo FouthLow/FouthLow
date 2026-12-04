@@ -18,7 +18,7 @@ Berfokus pada pembuatan prototipe game, mekanik interaktif, dan eksplorasi aset 
 ### 🚧 Current Project Progress
 
 <p align="center">
-  <img src="./assets/project-progress.svg" width="520" alt="Current Project Progress" />
+  <img src="./assets/project-progress.svg" width="100%" alt="Current Project Progress" />
 </p>
 
 ---
