@@ -5,12 +5,11 @@
 **Game Dev & Technical Artist**  
 Building game prototypes, tinkering with 3D and shaders, and putting together clean UI or 2D visuals along the way. Usually stuck between figuring out why a mechanic broke and making things feel smoother in-engine.
 
-[![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=262626)](https://github.com/FouthLow)
 [![Itch.io](https://img.shields.io/badge/ITCH.IO-111111?style=for-the-badge&logo=itch.io&logoColor=e5e5e5&labelColor=262626)](https://itch.io)
 [![YouTube](https://img.shields.io/badge/YOUTUBE-111111?style=for-the-badge&logo=youtube&logoColor=d4d4d4&labelColor=262626)](https://youtube.com)
-[![Discord](https://img.shields.io/badge/DISCORD-111111?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=262626)](https://discord.com/users/USERNAME_DISCORD)
+[![Discord](https://img.shields.io/badge/DISCORD-111111?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=262626)](https://discord.com/users/FouthMauMbg)
 <br/>
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=262626)](https://instagram.com/USERNAME_INSTAGRAM)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=262626)](https://instagram.com/sabiqakhairi)
 ![Profile Views](https://komarev.com/ghpvc/?username=FouthLow&style=for-the-badge&color=262626&label=VIEWS)
 
 ---
