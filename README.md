@@ -23,7 +23,7 @@
 </div>
 
 <p align="center">
-  <img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+  <img src="./assets/divider-pulse.svg" width="100%" alt="Section Divider" />
 </p>
 
 <img src="./assets/title-progress.svg" width="100%" alt="Current Project Progress" />
@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+  <img src="./assets/divider-pulse.svg" width="100%" alt="Section Divider" />
 </p>
 
 <img src="./assets/title-vibing.svg" width="100%" alt="Currently Vibing / Favorite Track" />
@@ -47,17 +47,17 @@
 </p>
 
 <p align="center">
-  <img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+  <img src="./assets/divider-pulse.svg" width="100%" alt="Section Divider" />
 </p>
 
-<img src="./assets/title-stats.svg" width="100%" alt="Statistik GitHub" />
+<img src="./assets/title-stats.svg" width="100%" alt="GitHub Statistics" />
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=FouthLow&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideNums=ffffff&currStreakNum=ffffff&sideLabels=c9d1d9&dates=8b949e&border=30363d&card_width=850" width="100%" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+  <img src="./assets/divider-pulse.svg" width="100%" alt="Section Divider" />
 </p>
 
 <img src="./assets/title-company.svg" width="100%" alt="Dream Company" />
@@ -65,39 +65,56 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="220">
-        <img src="./assets/ounstudio.svg?v=2" width="110" alt="Oun Studio" /><br/>
-        <sub><b>Oun Studio</b></sub>
+      <td align="center" valign="middle">
+        <img src="./assets/ounstudio.svg?v=2" width="60" alt="Oun Studio Logo" />
       </td>
-      <td align="center" width="220">
-        <img src="./assets/koeiTecmo.svg?v=2" width="110" alt="Koei Tecmo" /><br/>
-        <sub><b>Koei Tecmo</b></sub>
+      <td align="center" valign="middle">
+        <img src="./assets/badge-ounstudio.svg" width="248" alt="Oun Studio Metallic Badge" />
+      </td>
+      <td width="28"></td>
+      <td align="center" valign="middle">
+        <img src="./assets/koeiTecmo.svg?v=2" width="60" alt="Koei Tecmo Logo" />
+      </td>
+      <td align="center" valign="middle">
+        <img src="./assets/badge-koeitecmo.svg" width="248" alt="Koei Tecmo Metallic Badge" />
       </td>
     </tr>
   </table>
 </div>
 
 <p align="center">
-  <img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+  <img src="./assets/divider-pulse.svg" width="100%" alt="Section Divider" />
 </p>
 
 <img src="./assets/title-tools.svg" width="100%" alt="Tools & Game Engine" />
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=blender,unity,godot,robloxstudio,figma,vscode&theme=dark" height="48" alt="Blender, Unity, Godot, Roblox Studio, Figma, VS Code" />
-  </a>
-  <img src="./assets/icon-libresprite.svg" height="48" alt="LibreSprite" />
-  <img src="./assets/icon-blockbench.png" height="48" alt="Blockbench" />
-  <img src="./assets/icon-clippaint.png" height="48" alt="Clip Studio Paint" />
-  <img src="./assets/icon-live2d.jpeg" height="48" alt="Live2D" />
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=blender,unity,godot,robloxstudio,figma,vscode&theme=dark" height="48" alt="Blender, Unity, Godot, Roblox Studio, Figma, VS Code" />
+        </a>
+        <img src="./assets/icon-libresprite.svg" height="48" alt="LibreSprite" />
+        <img src="./assets/icon-blockbench.png" height="48" alt="Blockbench" />
+        <img src="./assets/icon-clippaint.png" height="48" alt="Clip Studio Paint" />
+        <img src="./assets/icon-live2d.jpeg" height="48" alt="Live2D" />
+      </td>
+    </tr>
+  </table>
+</div>
 
-<details>
-  <summary><sub>Pipeline & Focus Notes</sub></summary>
-  <br/>
+<br/>
 
-  - **3D & Shaders:** Prototyping mechanics, stylized lookdev, and in-engine feel.
-  - **2D & UI:** Pixel/sprite work, HUD layout, and character/VTuber prep.
+<div align="center">
+  <details>
+    <summary><sub>Pipeline & Focus Notes</sub></summary>
+    <br/>
+    <div align="left">
 
-</details>
+    - **3D & Shaders:** Prototyping mechanics, stylized lookdev, and in-engine feel.
+    - **2D & UI:** Pixel/sprite work, HUD layout, and character/VTuber prep.
+
+    </div>
+  </details>
+</div>
