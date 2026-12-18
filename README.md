@@ -1,16 +1,22 @@
+<div align="center">
+
 <img src="./assets/yoru.gif" width="100%" alt="Banner" />
 
 # Hi, I'm FouthLow 👋
 
 **Game Dev & Technical Artist**  
-Building game prototypes, tinkering with 3D and shaders, and putting together clean UI or 2D visuals along the way. Usually stuck between figuring out why a mechanic broke and making things feel smoother in-engine.
+*Building game prototypes, tinkering with 3D & shaders, and crafting clean UI or 2D visuals.*  
+<sub>Usually stuck between figuring out why a mechanic broke and making things feel smoother in-engine.</sub>
+
+<br/>
 
 [![Itch.io](https://img.shields.io/badge/ITCH.IO-111111?style=for-the-badge&logo=itch.io&logoColor=e5e5e5&labelColor=262626)](https://itch.io)
 [![YouTube](https://img.shields.io/badge/YOUTUBE-111111?style=for-the-badge&logo=youtube&logoColor=d4d4d4&labelColor=262626)](https://youtube.com)
 [![Discord](https://img.shields.io/badge/DISCORD-111111?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=262626)](https://discord.com/users/FouthMauMbg)
-<br/>
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=262626)](https://instagram.com/sabiqakhairi)
 ![Profile Views](https://komarev.com/ghpvc/?username=FouthLow&style=for-the-badge&color=262626&label=VIEWS)
+
+</div>
 
 ---
 
@@ -26,8 +32,10 @@ Building game prototypes, tinkering with 3D and shaders, and putting together cl
 
 <p align="center">
   <a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ?si=68df042d5c5b49cc">
-    <img src="./assets/spotify.svg?v=4" width="520" alt="Coming Up Roses - Harry Styles" />
+    <img src="./assets/spotify.svg?v=4" width="540" alt="Coming Up Roses - Harry Styles" />
   </a>
+  <br/>
+  <sub>Click card to listen on Spotify</sub>
 </p>
 
 ---
@@ -42,21 +50,40 @@ Building game prototypes, tinkering with 3D and shaders, and putting together cl
 
 <img src="./assets/title-company.svg" width="100%" alt="Dream Company" />
 
-<p align="center">
-    <img src="./assets/ounstudio.svg?v=2" width="16%" alt="Oun Studio" />
-    <img src="./assets/koeiTecmo.svg?v=2" width="16%" alt="Koei Tecmo" />
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="220">
+        <img src="./assets/ounstudio.svg?v=2" width="110" alt="Oun Studio" /><br/>
+        <sub><b>Oun Studio</b></sub>
+      </td>
+      <td align="center" width="220">
+        <img src="./assets/koeiTecmo.svg?v=2" width="110" alt="Koei Tecmo" /><br/>
+        <sub><b>Koei Tecmo</b></sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
 <img src="./assets/title-tools.svg" width="100%" alt="Tools & Game Engine" />
 
-<p align="left">
+<p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=blender,unity,godot,robloxstudio,figma,vscode&theme=dark" height="48" alt="Blender, Unity, Godot, Figma, VS Code" />
+    <img src="https://skillicons.dev/icons?i=blender,unity,godot,robloxstudio,figma,vscode&theme=dark" height="48" alt="Blender, Unity, Godot, Roblox Studio, Figma, VS Code" />
   </a>
   <img src="./assets/icon-libresprite.svg" height="48" alt="LibreSprite" />
-  <img src="./assets/icon-blockbench.png" height="48" alt="BlockBencht" />
+  <img src="./assets/icon-blockbench.png" height="48" alt="Blockbench" />
   <img src="./assets/icon-clippaint.png" height="48" alt="Clip Studio Paint" />
   <img src="./assets/icon-live2d.jpeg" height="48" alt="Live2D" />
 </p>
+
+<details>
+  <summary><sub>Pipeline & Focus Notes</sub></summary>
+  <br/>
+
+  - **3D & Shaders:** Prototyping mechanics, stylized lookdev, and in-engine feel.
+  - **2D & UI:** Pixel/sprite work, HUD layout, and character/VTuber prep.
+
+</details>
