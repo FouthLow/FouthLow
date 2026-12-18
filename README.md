@@ -16,9 +16,15 @@
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=262626)](https://instagram.com/sabiqakhairi)
 ![Profile Views](https://komarev.com/ghpvc/?username=FouthLow&style=for-the-badge&color=262626&label=VIEWS)
 
+<br/>
+
+<img src="./assets/status-hud.svg" width="100%" alt="FouthLow Runtime Status HUD" />
+
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+</p>
 
 <img src="./assets/title-progress.svg" width="100%" alt="Current Project Progress" />
 
@@ -26,7 +32,9 @@
   <img src="./assets/project-progress.svg" width="100%" alt="Current Project Progress" />
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+</p>
 
 <img src="./assets/title-vibing.svg" width="100%" alt="Currently Vibing / Favorite Track" />
 
@@ -38,7 +46,9 @@
   <sub>Click card to listen on Spotify</sub>
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+</p>
 
 <img src="./assets/title-stats.svg" width="100%" alt="Statistik GitHub" />
 
@@ -46,7 +56,9 @@
   <img src="https://streak-stats.demolab.com?user=FouthLow&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideNums=ffffff&currStreakNum=ffffff&sideLabels=c9d1d9&dates=8b949e&border=30363d&card_width=850" width="100%" alt="GitHub Streak" />
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+</p>
 
 <img src="./assets/title-company.svg" width="100%" alt="Dream Company" />
 
@@ -65,7 +77,9 @@
   </table>
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider-pulse.svg" width="100%" alt="Divider" />
+</p>
 
 <img src="./assets/title-tools.svg" width="100%" alt="Tools & Game Engine" />
 
