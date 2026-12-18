@@ -101,3 +101,10 @@
 
   </details>
 </div>
+
+<br/>
+
+<p align="center">
+  <img src="./assets/footer-wave.svg" width="100%" alt="EOF Footer Wave" />
+</p>
+
