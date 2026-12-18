@@ -62,25 +62,15 @@
 
 <img src="./assets/title-company.svg" width="100%" alt="Dream Company" />
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" valign="middle">
-        <img src="./assets/ounstudio.svg?v=2" width="60" alt="Oun Studio Logo" />
-      </td>
-      <td align="center" valign="middle">
-        <img src="./assets/badge-ounstudio.svg" width="248" alt="Oun Studio Metallic Badge" />
-      </td>
-      <td width="28"></td>
-      <td align="center" valign="middle">
-        <img src="./assets/koeiTecmo.svg?v=2" width="60" alt="Koei Tecmo Logo" />
-      </td>
-      <td align="center" valign="middle">
-        <img src="./assets/badge-koeitecmo.svg" width="248" alt="Koei Tecmo Metallic Badge" />
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <img src="./assets/ounstudio.svg?v=2" height="58" align="middle" alt="Oun Studio Logo" />
+  &nbsp;&nbsp;
+  <img src="./assets/badge-ounstudio.svg" height="58" align="middle" alt="Oun Studio Metallic Badge" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/koeiTecmo.svg?v=2" height="58" align="middle" alt="Koei Tecmo Logo" />
+  &nbsp;&nbsp;
+  <img src="./assets/badge-koeitecmo.svg" height="58" align="middle" alt="Koei Tecmo Metallic Badge" />
+</p>
 
 <p align="center">
   <img src="./assets/divider-pulse.svg" width="100%" alt="Section Divider" />
@@ -88,21 +78,15 @@
 
 <img src="./assets/title-tools.svg" width="100%" alt="Tools & Game Engine" />
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" valign="middle">
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=blender,unity,godot,robloxstudio,figma,vscode&theme=dark" height="48" alt="Blender, Unity, Godot, Roblox Studio, Figma, VS Code" />
-        </a>
-        <img src="./assets/icon-libresprite.svg" height="48" alt="LibreSprite" />
-        <img src="./assets/icon-blockbench.png" height="48" alt="Blockbench" />
-        <img src="./assets/icon-clippaint.png" height="48" alt="Clip Studio Paint" />
-        <img src="./assets/icon-live2d.jpeg" height="48" alt="Live2D" />
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=blender,unity,godot,robloxstudio,figma,vscode&theme=dark" height="48" alt="Blender, Unity, Godot, Roblox Studio, Figma, VS Code" />
+  </a>
+  <img src="./assets/icon-libresprite.svg" height="48" alt="LibreSprite" />
+  <img src="./assets/icon-blockbench.png" height="48" alt="Blockbench" />
+  <img src="./assets/icon-clippaint.png" height="48" alt="Clip Studio Paint" />
+  <img src="./assets/icon-live2d.jpeg" height="48" alt="Live2D" />
+</p>
 
 <br/>
 
@@ -115,6 +99,5 @@
     - **3D & Shaders:** Prototyping mechanics, stylized lookdev, and in-engine feel.
     - **2D & UI:** Pixel/sprite work, HUD layout, and character/VTuber prep.
 
-    </div>
   </details>
 </div>
