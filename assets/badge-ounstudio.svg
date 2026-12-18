@@ -1,0 +1,44 @@
+<svg width="268" height="62" viewBox="0 0 268 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="metalBorderSilver" x1="0" y1="0" x2="268" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b949e" />
+      <stop offset="45%" stop-color="#f0f6fc" />
+      <stop offset="100%" stop-color="#484f58" />
+    </linearGradient>
+    <linearGradient id="metalBgSilver" x1="0" y1="0" x2="0" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1c2128" />
+      <stop offset="55%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="sheenSilver" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e6edf3" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clipSilver">
+      <rect x="1.5" y="1.5" width="265" height="59" rx="10" />
+    </clipPath>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="265" height="59" rx="10" fill="url(#metalBgSilver)" stroke="url(#metalBorderSilver)" stroke-width="1.5" />
+
+  <g clip-path="url(#clipSilver)">
+    <polygon points="-90,0 -20,0 35,62 -35,62" fill="url(#sheenSilver)">
+      <animateTransform attributeName="transform" type="translate" from="-140 0" to="380 0" dur="3.8s" repeatCount="indefinite" />
+    </polygon>
+    <line x1="0" y1="2" x2="268" y2="2" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1" />
+  </g>
+
+  <path d="M11 19V11H19 M249 11H257V19 M11 43V51H19 M249 51H257V43" stroke="#9aa5b1" stroke-width="1.2" stroke-linecap="round" />
+
+  <circle cx="28" cy="31" r="4.5" fill="#e6edf3">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite" />
+  </circle>
+
+  <text x="45" y="27" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="1.2">
+    OUN STUDIO
+  </text>
+  <text x="45" y="44" fill="#9aa5b1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.8">
+    TITANIUM • DREAM STUDIO
+  </text>
+</svg>
