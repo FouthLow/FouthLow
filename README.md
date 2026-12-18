@@ -105,6 +105,6 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/footer-wave.svg" width="100%" alt="EOF Footer Wave" />
+  <img src="./assets/footer-wave.svg?v=99" width="100%" alt="EOF Footer Wave" />
 </p>
 
