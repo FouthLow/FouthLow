@@ -90,17 +90,6 @@
 
 <br/>
 
-<div align="center">
-  <details>
-    <summary><sub>Pipeline & Focus Notes</sub></summary>
-    <br/>
-    <div align="left">
-
-    - **3D & Shaders:** Prototyping mechanics, stylized lookdev, and in-engine feel.
-    - **2D & UI:** Pixel/sprite work, HUD layout, and character/VTuber prep.
-
-  </details>
-</div>
 
 <br/>
 
