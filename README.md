@@ -88,12 +88,16 @@
   <img src="./assets/icon-live2d.jpeg" height="48" alt="Live2D" />
 </p>
 
-<br/>
+<p align="center">
+  <img src="./assets/divider-pulse.svg" width="100%" alt="Section Divider" />
+</p>
 
+<p align="center">
+  <img src="./assets/telemetry.svg" width="100%" alt="Engine Telemetry" />
+</p>
 
 <br/>
 
 <p align="center">
   <img src="./assets/footer-wave.svg?v=99" width="100%" alt="EOF Footer Wave" />
 </p>
-
