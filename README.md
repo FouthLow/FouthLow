@@ -14,7 +14,6 @@
 [![Discord](https://img.shields.io/badge/DISCORD-111111?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=262626)](https://discord.com/users/FouthMauMbg)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=262626)](https://instagram.com/sabiqakhairi)
 [![Facebook](https://img.shields.io/badge/FACEBOOK-111111?style=for-the-badge&logo=facebook&logoColor=ffffff&labelColor=262626)](https://www.facebook.com/sabiqakhairi.sabiqakhairi/)
-![Profile Views](https://komarev.com/ghpvc/?username=FouthLow&style=for-the-badge&color=262626&label=VIEWS)
 
 <br/>
 
